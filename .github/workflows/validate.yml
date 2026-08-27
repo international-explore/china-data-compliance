@@ -1,0 +1,64 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # 03:00 Beijing time (19:00 UTC) — catches sources that go dead upstream.
+    - cron: "0 19 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: schema + archive integrity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # No pip install step: the validator is standard library only, on purpose.
+      # A contributor with a bare Python install runs exactly what CI runs.
+      - name: Validate datasets and archive integrity
+        run: python3 scripts/validate.py
+
+  links:
+    name: primary sources still reachable
+    runs-on: ubuntu-latest
+    # Upstream government sites rate-limit and occasionally block CI egress,
+    # so a dead link reports without failing the merge.
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check every source URL responds
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, urllib.error, sys
+
+          spec = json.load(open("scripts/sources.json", encoding="utf-8"))
+          ua = {"User-Agent": "Mozilla/5.0 (compatible; compliance-lib link-check)"}
+          dead = []
+          for s in spec["sources"]:
+              try:
+                  req = urllib.request.Request(s["url"], headers=ua)
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      print(f"  {r.status}  {s['id']}")
+              except Exception as exc:
+                  print(f"  DEAD {s['id']}: {type(exc).__name__}")
+                  dead.append(s["id"])
+          if dead:
+              print(f"\n{len(dead)} unreachable: {', '.join(dead)}")
+              sys.exit(1)
+          print("\nall source URLs reachable")
+          PY

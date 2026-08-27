@@ -1,0 +1,69 @@
+name: 补充一份法规/标准/通报
+description: 提交一份应当收录的官方文件
+title: "[来源] "
+labels: ["source"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本库只收录**有官方出处**的内容。请提供一手来源链接(官网原文),二手报道请注明并尽量附上其引用的原文。
+
+  - type: input
+    id: title
+    attributes:
+      label: 文件标题
+      description: 逐字照抄官方标题
+      placeholder: 个人信息保护合规审计管理办法
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: 官方来源 URL
+      description: 优先 cac.gov.cn / gov.cn / npc.gov.cn / tc260.org.cn / samr.gov.cn
+      placeholder: https://www.cac.gov.cn/...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 类型
+      options:
+        - law（法律）
+        - regulation（行政法规）
+        - rule（部门规章/规定）
+        - standard（国家标准）
+        - guide（实践指南）
+        - enforcement（执法通报）
+        - report（官方通报/成效）
+        - explainer（答记者问/政策解读）
+    validations:
+      required: true
+
+  - type: input
+    id: publisher
+    attributes:
+      label: 发文机关
+      placeholder: 国家互联网信息办公室
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么值得收录
+      description: 它带来什么**具体义务、门槛、期限或豁免**?合规负责人知道后会做什么不一样的动作?
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我确认该 URL 打开后是**文件正文**,不是门户首页或检索页
+          required: true
+        - label: 我没有编造日期或数字;不确定的地方我已注明
+          required: true

@@ -1,0 +1,51 @@
+name: 报错(日期/数字/口径有误)
+description: 指出库中某条内容与官方原文不符
+title: "[勘误] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        勘误是本库最欢迎的贡献。**请附上官方原文的原句**——我们按引文改,不按印象改。
+
+  - type: input
+    id: where
+    attributes:
+      label: 出错位置
+      description: 文件路径 + 大致位置
+      placeholder: docs/03-执法案例库.md,「近期通报批次」一节
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: 当前写法(照抄库里的原文)
+    validations:
+      required: true
+
+  - type: textarea
+    id: correct
+    attributes:
+      label: 正确写法 + 官方原句
+      description: 请粘贴官方原文中支持你说法的那一句,并给出链接
+      placeholder: |
+        正确写法:……
+        官方原句:「四、初念、零零汽等12款App未提供有效账号注销途径……」
+        来源:https://www.cac.gov.cn/2026-04/27/c_1779028107561553.htm
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 错误类型
+      options:
+        - 日期错(发布日/施行日混淆)
+        - 数字或门槛错
+        - 口径错(统计范围/适用对象)
+        - 状态错(征求意见稿当成已发布)
+        - 链接失效或指向错页
+        - 其他
+    validations:
+      required: true

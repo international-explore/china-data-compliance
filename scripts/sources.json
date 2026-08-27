@@ -1,0 +1,351 @@
+{
+  "_comment": "Single source of truth for archival. Every entry is fetched by scripts/fetch_sources.py and recorded in sources/MANIFEST.json with an sha256 digest. Add new entries here, never hand-edit MANIFEST.json.",
+  "_schema": {
+    "id": "stable slug, used as the archived filename",
+    "title": "official document title, verbatim",
+    "url": "official/primary source URL",
+    "category": "law | regulation | rule | standard | guide | enforcement | report | explainer",
+    "publisher": "issuing body",
+    "official": "true when the host is a government/standards body domain"
+  },
+  "sources": [
+    {
+      "id": "pipl-npc",
+      "title": "中华人民共和国个人信息保护法",
+      "url": "http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html",
+      "category": "law",
+      "publisher": "全国人民代表大会常务委员会",
+      "official": true
+    },
+    {
+      "id": "dsl-npc",
+      "title": "中华人民共和国数据安全法",
+      "url": "http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html",
+      "category": "law",
+      "publisher": "全国人民代表大会常务委员会",
+      "official": true
+    },
+    {
+      "id": "csl-npc",
+      "title": "中华人民共和国网络安全法",
+      "url": "https://www.cac.gov.cn/2016-11/07/c_1119867116.htm",
+      "category": "law",
+      "publisher": "全国人民代表大会常务委员会",
+      "official": true,
+      "note": "第1页(止于第二十条)。网信办正文分3页,施行日条款在第3页,故 csl-npc-p2 / csl-npc-p3 一并归档"
+    },
+    {
+      "id": "csl-npc-p2",
+      "title": "中华人民共和国网络安全法(第2页)",
+      "url": "https://www.cac.gov.cn/2016-11/07/c_1119867116_2.htm",
+      "category": "law",
+      "publisher": "全国人民代表大会常务委员会",
+      "official": true
+    },
+    {
+      "id": "csl-npc-p3",
+      "title": "中华人民共和国网络安全法(第3页,含附则与施行日)",
+      "url": "https://www.cac.gov.cn/2016-11/07/c_1119867116_3.htm",
+      "category": "law",
+      "publisher": "全国人民代表大会常务委员会",
+      "official": true
+    },
+    {
+      "id": "csl-amendment-2025",
+      "title": "全国人民代表大会常务委员会关于修改《中华人民共和国网络安全法》的决定",
+      "url": "http://www.npc.gov.cn/npc/c2/c30834/202510/t20251028_449048.html",
+      "category": "law",
+      "publisher": "全国人民代表大会常务委员会",
+      "official": true,
+      "note": "网络安全法自2016年制定以来首次修改,自2026年1月1日起施行"
+    },
+    {
+      "id": "network-data-security-regulation-govcn",
+      "title": "网络数据安全管理条例",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202409/content_6977767.htm",
+      "category": "regulation",
+      "publisher": "国务院",
+      "official": true
+    },
+    {
+      "id": "cross-border-assessment-measures",
+      "title": "数据出境安全评估办法",
+      "url": "https://www.cac.gov.cn/2022-07/07/c_1658811536396503.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cross-border-standard-contract-measures",
+      "title": "个人信息出境标准合同办法",
+      "url": "https://www.cac.gov.cn/2023-02/24/c_1678884830036813.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cross-border-standard-contract-announcement",
+      "title": "国家互联网信息办公室公布《个人信息出境标准合同办法》",
+      "url": "https://www.cac.gov.cn/2023-02/24/c_1678884831596384.htm",
+      "category": "report",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cross-border-policy-qa-2025-04",
+      "title": "数据出境安全管理政策问答(2025年4月)",
+      "url": "https://www.cac.gov.cn/2025-04/09/c_1745906286623776.htm",
+      "category": "explainer",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cross-border-policy-qa-2025-10",
+      "title": "数据出境安全管理政策问答(2025年10月)",
+      "url": "https://www.cac.gov.cn/2025-10/31/c_1763633376984070.htm",
+      "category": "explainer",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cross-border-policy-qa-2026-01",
+      "title": "数据出境安全管理政策法规问答(2026年1月)",
+      "url": "https://www.cac.gov.cn/2026-01/30/c_1771505108953002.htm",
+      "category": "explainer",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "minors-network-protection-regulation",
+      "title": "未成年人网络保护条例",
+      "url": "https://www.cac.gov.cn/2023-10/24/c_1699806932316206.htm",
+      "category": "regulation",
+      "publisher": "国务院",
+      "official": true
+    },
+    {
+      "id": "children-pi-protection-provisions",
+      "title": "儿童个人信息网络保护规定",
+      "url": "https://www.cac.gov.cn/2019-08/23/c_1124913903.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cybersecurity-review-measures-2022",
+      "title": "网络安全审查办法(2022)",
+      "url": "https://www.cac.gov.cn/2022-01/04/c_1642894602182845.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室等十三部门",
+      "official": true
+    },
+    {
+      "id": "cross-border-provisions-fulltext",
+      "title": "促进和规范数据跨境流动规定",
+      "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cross-border-provisions-announcement",
+      "title": "国家互联网信息办公室公布《促进和规范数据跨境流动规定》",
+      "url": "https://www.cac.gov.cn/2024-03/22/c_1712776612187994.htm",
+      "category": "report",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cross-border-year1-review",
+      "title": "《促进和规范数据跨境流动规定》实施一周年数据出境安全管理工作取得积极成效",
+      "url": "https://www.cac.gov.cn/2025-03/21/c_1744174598705025.htm",
+      "category": "report",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cross-border-year2-review",
+      "title": "《促进和规范数据跨境流动规定》实施两周年数据出境安全管理工作再上新台阶",
+      "url": "https://www.cac.gov.cn/2026-03/23/c_1775999628849905.htm",
+      "category": "report",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cross-border-provisions-mofcom-qa",
+      "title": "《促进和规范数据跨境流动规定》答记者问",
+      "url": "https://policy.mofcom.gov.cn/claw/policyInfo.shtml?id=6170",
+      "category": "explainer",
+      "publisher": "商务部 全球法规网",
+      "official": true
+    },
+    {
+      "id": "compliance-audit-measures-announcement",
+      "title": "国家互联网信息办公室公布《个人信息保护合规审计管理办法》",
+      "url": "https://www.cac.gov.cn/2025-02/14/c_1741232791991016.htm",
+      "category": "report",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "compliance-audit-measures-fulltext",
+      "title": "个人信息保护合规审计管理办法(国家互联网信息办公室令 第18号)",
+      "url": "https://www.cac.gov.cn/2025-02/14/c_1741233507681519.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "compliance-audit-measures-qa",
+      "title": "《个人信息保护合规审计管理办法》实施有关事项答记者问",
+      "url": "https://www.cac.gov.cn/2025-05/27/c_1750056480898746.htm",
+      "category": "explainer",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "face-recognition-measures-fulltext",
+      "title": "人脸识别技术应用安全管理办法",
+      "url": "https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室、公安部",
+      "official": true
+    },
+    {
+      "id": "face-recognition-measures-announcement",
+      "title": "国家互联网信息办公室、公安部联合公布《人脸识别技术应用安全管理办法》",
+      "url": "https://www.cac.gov.cn/2025-03/21/c_1744174262342111.htm",
+      "category": "report",
+      "publisher": "国家互联网信息办公室、公安部",
+      "official": true
+    },
+    {
+      "id": "genai-interim-measures",
+      "title": "生成式人工智能服务管理暂行办法",
+      "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室等七部门",
+      "official": true
+    },
+    {
+      "id": "genai-filing-2025-announcement",
+      "title": "国家互联网信息办公室关于发布2025年生成式人工智能服务已备案信息的公告",
+      "url": "https://www.cac.gov.cn/2026-01/09/c_1769688009588554.htm",
+      "category": "report",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "app-notice-2026-04-33apps",
+      "title": "关于33款App个人信息收集使用问题的通报",
+      "url": "https://www.cac.gov.cn/2026-04/27/c_1779028107561553.htm",
+      "category": "enforcement",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "app-notice-2026-04-xinhua",
+      "title": "关于33款App个人信息收集使用问题的通报(新华网转载)",
+      "url": "https://www.news.cn/legal/20260427/30c3e6102a9748ea8afbf7f99b8d46e7/c.html",
+      "category": "enforcement",
+      "publisher": "新华网",
+      "official": false
+    },
+    {
+      "id": "app-notice-2025-annual-summary",
+      "title": "违规收集使用个人信息 去年超千款App等被通报",
+      "url": "https://www.news.cn/20260612/ab327a86e730401faa5d584c9c5dd490/c.html",
+      "category": "enforcement",
+      "publisher": "新华网",
+      "official": false
+    },
+    {
+      "id": "tc260-audit-requirements-notice",
+      "title": "关于发布《网络安全标准实践指南——个人信息保护合规审计要求》的通知",
+      "url": "https://www.tc260.org.cn/portal/article/2/20250519172429",
+      "category": "guide",
+      "publisher": "全国网络安全标准化技术委员会",
+      "official": true
+    },
+    {
+      "id": "tc260-pi-standard-system-2025",
+      "title": "个人信息保护国家标准体系(2025版)",
+      "url": "https://www.tc260.org.cn/upload/2025-08-15/1755260054246031200.pdf",
+      "category": "guide",
+      "publisher": "全国网络安全标准化技术委员会",
+      "official": true
+    },
+    {
+      "id": "tc260-doc-2025-09-16",
+      "title": "TC260 发布文件(2025-09-16)",
+      "url": "https://www.tc260.org.cn/upload/2025-09-16/1757991247699056052.pdf",
+      "category": "guide",
+      "publisher": "全国网络安全标准化技术委员会",
+      "official": true
+    },
+    {
+      "id": "tc260-portal",
+      "title": "全国网络安全标准化技术委员会 官网首页",
+      "url": "https://www.tc260.org.cn/",
+      "category": "guide",
+      "publisher": "全国网络安全标准化技术委员会",
+      "official": true
+    },
+    {
+      "id": "gbt-43697-2024-openstd",
+      "title": "GB/T 43697-2024 数据安全技术 数据分类分级规则",
+      "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F0C385EDC38CBF277AEC021F23126ADE",
+      "category": "standard",
+      "publisher": "国家市场监督管理总局、国家标准化管理委员会",
+      "official": true
+    },
+    {
+      "id": "network-data-regulation-explainer-xinhua",
+      "title": "一图读懂《网络数据安全管理条例》",
+      "url": "https://www.news.cn/politics/20250103/80230ae019b04809b6599ec6bf6061fb/c.html",
+      "category": "explainer",
+      "publisher": "新华网",
+      "official": false
+    },
+    {
+      "id": "algorithm-recommendation-provisions",
+      "title": "互联网信息服务算法推荐管理规定",
+      "url": "https://www.cac.gov.cn/2022-01/04/c_1642894606364259.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室等四部门",
+      "official": true
+    },
+    {
+      "id": "deep-synthesis-provisions",
+      "title": "互联网信息服务深度合成管理规定",
+      "url": "https://www.cac.gov.cn/2022-12/11/c_1672221949318230.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室等三部门",
+      "official": true
+    },
+    {
+      "id": "automotive-data-provisions",
+      "title": "汽车数据安全管理若干规定(试行)",
+      "url": "https://www.cac.gov.cn/2021-08/20/c_1631049984897667.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室等五部门",
+      "official": true
+    },
+    {
+      "id": "app-necessary-pi-scope",
+      "title": "常见类型移动互联网应用程序必要个人信息范围规定",
+      "url": "https://www.cac.gov.cn/2021-03/22/c_1617990997054277.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室等四部门",
+      "official": true
+    },
+    {
+      "id": "app-violation-identification-method",
+      "title": "App违法违规收集使用个人信息行为认定方法",
+      "url": "https://www.cac.gov.cn/2019-12/27/c_1578986455686625.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室等四部门",
+      "official": true
+    }
+  ]
+}
