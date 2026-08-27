@@ -111,6 +111,27 @@ def validate_schema(value, schema: dict, path: str) -> None:
 # --------------------------------------------------------------------------
 
 
+_PUNCT_RE = re.compile(r"[\s《》（）()「」\[\]、,,。:：·\-—_|]")
+# Site-name suffixes every CAC/NPC page appends to its <title>.
+_SITE_SUFFIX_RE = re.compile(
+    r"(中央网络安全和信息化委员会办公室|中华人民共和国国家互联网信息办公室|中国人大网|中国政府网|新华网)"
+)
+
+
+def titles_agree(declared: str, served: str, prefix: int = 12) -> bool:
+    """Does the page we archived look like the document we asked for?
+
+    Compared on a punctuation-stripped prefix, because served titles carry a
+    site-name suffix and declared titles may carry our own parenthetical notes
+    ("(第3页,含附则)"). Either one containing the other's head is enough.
+    """
+    d = _PUNCT_RE.sub("", _SITE_SUFFIX_RE.sub("", declared or ""))
+    s = _PUNCT_RE.sub("", _SITE_SUFFIX_RE.sub("", served or ""))
+    if not d or not s:
+        return True
+    return d[:prefix] in s or s[:prefix] in d
+
+
 def load_manifest() -> dict[str, dict]:
     if not MANIFEST.exists():
         err("sources/MANIFEST.json missing — run scripts/fetch_sources.py first")
@@ -152,12 +173,21 @@ def check_archive_integrity(manifest: dict[str, dict]) -> None:
                 f"Re-fetch with --only {sid} instead of hand-editing."
             )
         served = rec.get("served_title", "")
-        # A government portal answering 200 with its homepage is the classic trap.
+        # A government portal answering 200 with its homepage is the classic trap:
+        # the request succeeds, the archive looks fine, and the content is wrong.
         if served and served.strip() in {"首页", "中国人大网", "中国政府网"}:
-            warn(
-                f"source {sid!r}: served_title is {served!r} — the URL may resolve to a "
-                f"portal index rather than the document. Verify the archived text."
+            err(
+                f"source {sid!r}: served_title is {served!r} — the URL resolves to a "
+                f"portal index rather than the document. Fix the URL and re-fetch."
             )
+        elif served and not titles_agree(rec.get("title", ""), served):
+            warn(
+                f"source {sid!r}: declared title and served title diverge\n"
+                f"      declared: {rec.get('title','')[:60]}\n"
+                f"      served:   {served[:60]}"
+            )
+        if served and rec.get("text_chars", 0) < 400:
+            warn(f"source {sid!r}: only {rec.get('text_chars', 0)} chars of text — likely a stub or image-only page")
 
 
 def check_json_datasets(manifest: dict[str, dict]) -> None:
