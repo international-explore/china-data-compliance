@@ -173,6 +173,21 @@ def check_archive_integrity(manifest: dict[str, dict]) -> None:
                 f"(manifest {rec['sha256'][:12]}, file {digest[:12]}). "
                 f"Re-fetch with --only {sid} instead of hand-editing."
             )
+        # The text layer is what quotes are checked against, so it is tamper-
+        # evidence too — an edit outside any quoted span would otherwise pass.
+        if rec.get("text_path"):
+            text_file = REPO / rec["text_path"]
+            if not text_file.exists():
+                err(f"source {sid!r}: text layer missing at {rec['text_path']}")
+            elif rec.get("text_sha256"):
+                tdigest = hashlib.sha256(text_file.read_bytes()).hexdigest()
+                if tdigest != rec["text_sha256"]:
+                    err(
+                        f"source {sid!r}: text_sha256 mismatch — the extracted text was "
+                        f"modified (manifest {rec['text_sha256'][:12]}, file {tdigest[:12]})."
+                    )
+            else:
+                warn(f"source {sid!r}: no text_sha256 recorded — re-fetch to add one")
         served = rec.get("served_title", "")
         # A government portal answering 200 with its homepage is the classic trap:
         # the request succeeds, the archive looks fine, and the content is wrong.
@@ -374,10 +389,17 @@ def check_docs_links(manifest: dict[str, dict]) -> None:
     for md in sorted(DOCS.glob("*.md")):
         text = md.read_text(encoding="utf-8")
         cited.update(re.findall(r"https?://[^\s<>()\[\]\"]+", text))
+    def is_document_url(u: str) -> bool:
+        # Bare hostnames in the "稳定来源" sections are navigation links, not
+        # citations, and can never be archived — warning on them forever is noise.
+        path = re.sub(r"^https?://[^/]+", "", u)
+        return path not in ("", "/")
+
     gov_cited = {
         u.rstrip(".,;)")
         for u in cited
         if re.search(r"(gov\.cn|tc260\.org\.cn|samr\.gov\.cn|npc\.gov\.cn)", u)
+        and is_document_url(u)
     }
     unarchived = sorted(gov_cited - archived_urls)
     for url in unarchived:

@@ -62,7 +62,8 @@
       "source_id": "dsl-npc",
       "source_url": "http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html",
       "verification": "confirmed",
-      "evidence_quote": "自2021年9月1日起施行。"
+      "evidence_quote": "2021年6月10日第十三届全国人民代表大会常务委员会第二十九次会议通过 …… 自2021年9月1日起施行。",
+      "promulgated_date": "2021-06-10"
     },
     {
       "id": "pipl",
@@ -354,7 +355,7 @@
       "id": "app-violation-identification-method",
       "name": "App违法违规收集使用个人信息行为认定方法",
       "level": "normative_document",
-      "publisher": "国家互联网信息办公室等四部门",
+      "publisher": "国家互联网信息办公室、工业和信息化部、公安部、市场监管总局",
       "status": "in_force",
       "topics": [
         "app",
@@ -364,8 +365,9 @@
       "summary": "认定App违法违规收集使用个人信息的六大类行为,是通报与整改的判定标准。",
       "source_id": "app-violation-identification-method",
       "source_url": "https://www.cac.gov.cn/2019-12/27/c_1578986455686625.htm",
-      "verification": "unverified",
-      "conflict_note": "归档正文为印发通知形式,未见独立施行日条款,暂不填 effective_date。"
+      "verification": "confirmed",
+      "conflict_note": "归档正文为印发通知形式,未见独立施行日条款,故不填 effective_date;该文件为2019年印发(国信办秘字〔2019〕191号)。",
+      "evidence_quote": "根据《关于开展App违法违规收集使用个人信息专项治理的公告》，为监督管理部门认定App违法违规收集使用个人信息行为提供参考，为App运营者自查自纠和网民社会监督提供指引，落实《网络安全法》等法律法规，制定本方法。"
     },
     {
       "id": "gbt-43697-2024",

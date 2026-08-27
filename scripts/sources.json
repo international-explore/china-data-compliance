@@ -15,7 +15,8 @@
       "url": "http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html",
       "category": "law",
       "publisher": "全国人民代表大会常务委员会",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "dsl-npc",
@@ -23,7 +24,8 @@
       "url": "http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html",
       "category": "law",
       "publisher": "全国人民代表大会常务委员会",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "csl-npc",
@@ -32,7 +34,8 @@
       "category": "law",
       "publisher": "全国人民代表大会常务委员会",
       "official": true,
-      "note": "第1页(止于第二十条)。网信办正文分3页,施行日条款在第3页,故 csl-npc-p2 / csl-npc-p3 一并归档"
+      "note": "第1页(止于第二十条)。网信办正文分3页,施行日条款在第3页,故 csl-npc-p2 / csl-npc-p3 一并归档",
+      "doc_kind": "fulltext"
     },
     {
       "id": "csl-npc-p2",
@@ -40,7 +43,8 @@
       "url": "https://www.cac.gov.cn/2016-11/07/c_1119867116_2.htm",
       "category": "law",
       "publisher": "全国人民代表大会常务委员会",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "csl-npc-p3",
@@ -48,7 +52,8 @@
       "url": "https://www.cac.gov.cn/2016-11/07/c_1119867116_3.htm",
       "category": "law",
       "publisher": "全国人民代表大会常务委员会",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "csl-amendment-2025",
@@ -57,7 +62,8 @@
       "category": "law",
       "publisher": "全国人民代表大会常务委员会",
       "official": true,
-      "note": "网络安全法自2016年制定以来首次修改,自2026年1月1日起施行"
+      "note": "网络安全法自2016年制定以来首次修改,自2026年1月1日起施行",
+      "doc_kind": "fulltext"
     },
     {
       "id": "network-data-security-regulation-govcn",
@@ -65,7 +71,8 @@
       "url": "https://www.gov.cn/zhengce/zhengceku/202409/content_6977767.htm",
       "category": "regulation",
       "publisher": "国务院",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "cross-border-assessment-measures",
@@ -73,7 +80,8 @@
       "url": "https://www.cac.gov.cn/2022-07/07/c_1658811536396503.htm",
       "category": "rule",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "cross-border-standard-contract-measures",
@@ -81,7 +89,8 @@
       "url": "https://www.cac.gov.cn/2023-02/24/c_1678884830036813.htm",
       "category": "rule",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "cross-border-standard-contract-announcement",
@@ -89,7 +98,8 @@
       "url": "https://www.cac.gov.cn/2023-02/24/c_1678884831596384.htm",
       "category": "report",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "announcement"
     },
     {
       "id": "cross-border-policy-qa-2025-04",
@@ -97,7 +107,8 @@
       "url": "https://www.cac.gov.cn/2025-04/09/c_1745906286623776.htm",
       "category": "explainer",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "cross-border-policy-qa-2025-10",
@@ -105,7 +116,8 @@
       "url": "https://www.cac.gov.cn/2025-10/31/c_1763633376984070.htm",
       "category": "explainer",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "cross-border-policy-qa-2026-01",
@@ -113,7 +125,8 @@
       "url": "https://www.cac.gov.cn/2026-01/30/c_1771505108953002.htm",
       "category": "explainer",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "announcement"
     },
     {
       "id": "minors-network-protection-regulation",
@@ -121,7 +134,8 @@
       "url": "https://www.cac.gov.cn/2023-10/24/c_1699806932316206.htm",
       "category": "regulation",
       "publisher": "国务院",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "children-pi-protection-provisions",
@@ -129,7 +143,8 @@
       "url": "https://www.cac.gov.cn/2019-08/23/c_1124913903.htm",
       "category": "rule",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "cybersecurity-review-measures-2022",
@@ -137,7 +152,8 @@
       "url": "https://www.cac.gov.cn/2022-01/04/c_1642894602182845.htm",
       "category": "rule",
       "publisher": "国家互联网信息办公室等十三部门",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "cross-border-provisions-fulltext",
@@ -145,7 +161,8 @@
       "url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
       "category": "rule",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "cross-border-provisions-announcement",
@@ -153,7 +170,8 @@
       "url": "https://www.cac.gov.cn/2024-03/22/c_1712776612187994.htm",
       "category": "report",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "cross-border-year1-review",
@@ -161,7 +179,8 @@
       "url": "https://www.cac.gov.cn/2025-03/21/c_1744174598705025.htm",
       "category": "report",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "cross-border-year2-review",
@@ -169,7 +188,8 @@
       "url": "https://www.cac.gov.cn/2026-03/23/c_1775999628849905.htm",
       "category": "report",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "cross-border-provisions-mofcom-qa",
@@ -177,7 +197,8 @@
       "url": "https://policy.mofcom.gov.cn/claw/policyInfo.shtml?id=6170",
       "category": "explainer",
       "publisher": "商务部 全球法规网",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "compliance-audit-measures-announcement",
@@ -185,7 +206,8 @@
       "url": "https://www.cac.gov.cn/2025-02/14/c_1741232791991016.htm",
       "category": "report",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "compliance-audit-measures-fulltext",
@@ -193,7 +215,8 @@
       "url": "https://www.cac.gov.cn/2025-02/14/c_1741233507681519.htm",
       "category": "rule",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "compliance-audit-measures-qa",
@@ -201,7 +224,8 @@
       "url": "https://www.cac.gov.cn/2025-05/27/c_1750056480898746.htm",
       "category": "explainer",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "announcement"
     },
     {
       "id": "face-recognition-measures-fulltext",
@@ -209,7 +233,8 @@
       "url": "https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm",
       "category": "rule",
       "publisher": "国家互联网信息办公室、公安部",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "face-recognition-measures-announcement",
@@ -217,7 +242,8 @@
       "url": "https://www.cac.gov.cn/2025-03/21/c_1744174262342111.htm",
       "category": "report",
       "publisher": "国家互联网信息办公室、公安部",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "genai-interim-measures",
@@ -225,7 +251,8 @@
       "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
       "category": "rule",
       "publisher": "国家互联网信息办公室等七部门",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "genai-filing-2025-announcement",
@@ -233,7 +260,8 @@
       "url": "https://www.cac.gov.cn/2026-01/09/c_1769688009588554.htm",
       "category": "report",
       "publisher": "国家互联网信息办公室",
-      "official": true
+      "official": true,
+      "doc_kind": "announcement"
     },
     {
       "id": "app-notice-2026-04-33apps",
@@ -241,23 +269,8 @@
       "url": "https://www.cac.gov.cn/2026-04/27/c_1779028107561553.htm",
       "category": "enforcement",
       "publisher": "国家互联网信息办公室",
-      "official": true
-    },
-    {
-      "id": "app-notice-2026-04-xinhua",
-      "title": "关于33款App个人信息收集使用问题的通报(新华网转载)",
-      "url": "https://www.news.cn/legal/20260427/30c3e6102a9748ea8afbf7f99b8d46e7/c.html",
-      "category": "enforcement",
-      "publisher": "新华网",
-      "official": false
-    },
-    {
-      "id": "app-notice-2025-annual-summary",
-      "title": "违规收集使用个人信息 去年超千款App等被通报",
-      "url": "https://www.news.cn/20260612/ab327a86e730401faa5d584c9c5dd490/c.html",
-      "category": "enforcement",
-      "publisher": "新华网",
-      "official": false
+      "official": true,
+      "doc_kind": "announcement"
     },
     {
       "id": "tc260-audit-requirements-notice",
@@ -265,7 +278,8 @@
       "url": "https://www.tc260.org.cn/portal/article/2/20250519172429",
       "category": "guide",
       "publisher": "全国网络安全标准化技术委员会",
-      "official": true
+      "official": true,
+      "doc_kind": "announcement"
     },
     {
       "id": "tc260-pi-standard-system-2025",
@@ -273,7 +287,8 @@
       "url": "https://www.tc260.org.cn/upload/2025-08-15/1755260054246031200.pdf",
       "category": "guide",
       "publisher": "全国网络安全标准化技术委员会",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "tc260-doc-2025-09-16",
@@ -281,7 +296,8 @@
       "url": "https://www.tc260.org.cn/upload/2025-09-16/1757991247699056052.pdf",
       "category": "guide",
       "publisher": "全国网络安全标准化技术委员会",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "gbt-43697-2024-openstd",
@@ -289,15 +305,8 @@
       "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F0C385EDC38CBF277AEC021F23126ADE",
       "category": "standard",
       "publisher": "国家市场监督管理总局、国家标准化管理委员会",
-      "official": true
-    },
-    {
-      "id": "network-data-regulation-explainer-xinhua",
-      "title": "一图读懂《网络数据安全管理条例》",
-      "url": "https://www.news.cn/politics/20250103/80230ae019b04809b6599ec6bf6061fb/c.html",
-      "category": "explainer",
-      "publisher": "新华网",
-      "official": false
+      "official": true,
+      "doc_kind": "index"
     },
     {
       "id": "algorithm-recommendation-provisions",
@@ -305,7 +314,8 @@
       "url": "https://www.cac.gov.cn/2022-01/04/c_1642894606364259.htm",
       "category": "rule",
       "publisher": "国家互联网信息办公室等四部门",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "deep-synthesis-provisions",
@@ -313,7 +323,8 @@
       "url": "https://www.cac.gov.cn/2022-12/11/c_1672221949318230.htm",
       "category": "rule",
       "publisher": "国家互联网信息办公室等三部门",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "automotive-data-provisions",
@@ -321,7 +332,8 @@
       "url": "https://www.cac.gov.cn/2021-08/20/c_1631049984897667.htm",
       "category": "rule",
       "publisher": "国家互联网信息办公室等五部门",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "app-necessary-pi-scope",
@@ -329,7 +341,8 @@
       "url": "https://www.cac.gov.cn/2021-03/22/c_1617990997054277.htm",
       "category": "rule",
       "publisher": "国家互联网信息办公室等四部门",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "app-violation-identification-method",
@@ -337,7 +350,8 @@
       "url": "https://www.cac.gov.cn/2019-12/27/c_1578986455686625.htm",
       "category": "rule",
       "publisher": "国家互联网信息办公室等四部门",
-      "official": true
+      "official": true,
+      "doc_kind": "fulltext"
     },
     {
       "id": "network-data-risk-assessment-2026-08-20",
@@ -346,7 +360,8 @@
       "category": "rule",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据专栏总入口"
+      "discovered_via": "CAC 数据专栏/数据专栏总入口",
+      "doc_kind": "announcement"
     },
     {
       "id": "special-action-progress-2026-08-19",
@@ -355,7 +370,8 @@
       "category": "report",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据专栏总入口"
+      "discovered_via": "CAC 数据专栏/数据专栏总入口",
+      "doc_kind": "announcement"
     },
     {
       "id": "pi-policy-qa-2026-08-12",
@@ -364,7 +380,8 @@
       "category": "explainer",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据专栏总入口"
+      "discovered_via": "CAC 数据专栏/数据专栏总入口",
+      "doc_kind": "announcement"
     },
     {
       "id": "large-pi-processor-draft-draft-2026-08-07",
@@ -373,7 +390,8 @@
       "category": "rule",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据专栏总入口"
+      "discovered_via": "CAC 数据专栏/数据专栏总入口",
+      "doc_kind": "fulltext"
     },
     {
       "id": "cross-border-policy-qa-2026-07-24",
@@ -382,7 +400,8 @@
       "category": "explainer",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据专栏总入口"
+      "discovered_via": "CAC 数据专栏/数据专栏总入口",
+      "doc_kind": "fulltext"
     },
     {
       "id": "financial-data-classification-guide-2026-06-13",
@@ -391,7 +410,8 @@
       "category": "guide",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据专栏总入口"
+      "discovered_via": "CAC 数据专栏/数据专栏总入口",
+      "doc_kind": "announcement"
     },
     {
       "id": "financial-data-classification-guide-2026-06-13-2",
@@ -400,7 +420,8 @@
       "category": "guide",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据专栏总入口"
+      "discovered_via": "CAC 数据专栏/数据专栏总入口",
+      "doc_kind": "fulltext"
     },
     {
       "id": "china-pi-report-2025-2026-06-12",
@@ -409,7 +430,8 @@
       "category": "report",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据专栏总入口"
+      "discovered_via": "CAC 数据专栏/数据专栏总入口",
+      "doc_kind": "announcement"
     },
     {
       "id": "china-pi-report-2025-2026-06-12-2",
@@ -418,7 +440,8 @@
       "category": "report",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据专栏总入口"
+      "discovered_via": "CAC 数据专栏/数据专栏总入口",
+      "doc_kind": "announcement"
     },
     {
       "id": "china-pi-report-2025-2026-06-12-3",
@@ -427,7 +450,8 @@
       "category": "report",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据专栏总入口"
+      "discovered_via": "CAC 数据专栏/数据专栏总入口",
+      "doc_kind": "fulltext"
     },
     {
       "id": "app-notice-2026-06-11",
@@ -436,7 +460,8 @@
       "category": "enforcement",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据专栏总入口"
+      "discovered_via": "CAC 数据专栏/数据专栏总入口",
+      "doc_kind": "announcement"
     },
     {
       "id": "pi-policy-qa-2026-04-29",
@@ -445,7 +470,8 @@
       "category": "explainer",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/个人信息保护"
+      "discovered_via": "CAC 数据专栏/个人信息保护",
+      "doc_kind": "fulltext"
     },
     {
       "id": "audit-certified-institutions-b2-2026-03-26",
@@ -454,7 +480,8 @@
       "category": "report",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/个人信息保护"
+      "discovered_via": "CAC 数据专栏/个人信息保护",
+      "doc_kind": "announcement"
     },
     {
       "id": "pi-policy-qa-2026-01-09",
@@ -463,7 +490,8 @@
       "category": "explainer",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/个人信息保护"
+      "discovered_via": "CAC 数据专栏/个人信息保护",
+      "doc_kind": "fulltext"
     },
     {
       "id": "pi-cert-institutions-2025-12-30",
@@ -472,7 +500,8 @@
       "category": "report",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/个人信息出境认证"
+      "discovered_via": "CAC 数据专栏/个人信息出境认证",
+      "doc_kind": "announcement"
     },
     {
       "id": "minors-audit-reporting-2025-12-29",
@@ -481,7 +510,8 @@
       "category": "rule",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/个人信息保护"
+      "discovered_via": "CAC 数据专栏/个人信息保护",
+      "doc_kind": "announcement"
     },
     {
       "id": "pi-cert-standard-change-2025-12-25",
@@ -490,7 +520,8 @@
       "category": "rule",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/个人信息出境认证"
+      "discovered_via": "CAC 数据专栏/个人信息出境认证",
+      "doc_kind": "announcement"
     },
     {
       "id": "audit-certified-institutions-b1-2025-10-21",
@@ -499,7 +530,8 @@
       "category": "report",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/个人信息保护"
+      "discovered_via": "CAC 数据专栏/个人信息保护",
+      "doc_kind": "announcement"
     },
     {
       "id": "pi-export-certification-measures-2025-10-17",
@@ -508,7 +540,8 @@
       "category": "rule",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/政策法规"
+      "discovered_via": "CAC 数据专栏/政策法规",
+      "doc_kind": "fulltext"
     },
     {
       "id": "platform-supervision-committee-draft-draft-2025-09-12",
@@ -517,7 +550,8 @@
       "category": "rule",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/政策法规"
+      "discovered_via": "CAC 数据专栏/政策法规",
+      "doc_kind": "fulltext"
     },
     {
       "id": "dpo-reporting-2025-07-18",
@@ -526,7 +560,8 @@
       "category": "rule",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/个人信息保护"
+      "discovered_via": "CAC 数据专栏/个人信息保护",
+      "doc_kind": "announcement"
     },
     {
       "id": "cross-border-assessment-guide-v3-2025-06-27",
@@ -535,7 +570,8 @@
       "category": "guide",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据出境安全评估"
+      "discovered_via": "CAC 数据专栏/数据出境安全评估",
+      "doc_kind": "announcement"
     },
     {
       "id": "cross-border-policy-qa-2025-05-30",
@@ -544,7 +580,8 @@
       "category": "explainer",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/政策法规"
+      "discovered_via": "CAC 数据专栏/政策法规",
+      "doc_kind": "fulltext"
     },
     {
       "id": "face-recognition-filing-2025-05-30",
@@ -553,7 +590,8 @@
       "category": "rule",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/政策法规"
+      "discovered_via": "CAC 数据专栏/政策法规",
+      "doc_kind": "announcement"
     },
     {
       "id": "app-notice-2025-05-06",
@@ -562,7 +600,8 @@
       "category": "enforcement",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/工作动态"
+      "discovered_via": "CAC 数据专栏/工作动态",
+      "doc_kind": "announcement"
     },
     {
       "id": "cross-border-assessment-guide-v2-2024-03-22",
@@ -571,7 +610,8 @@
       "category": "guide",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据出境安全评估"
+      "discovered_via": "CAC 数据专栏/数据出境安全评估",
+      "doc_kind": "announcement"
     },
     {
       "id": "provincial-contacts-2023-11-03",
@@ -580,7 +620,8 @@
       "category": "guide",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据出境安全评估"
+      "discovered_via": "CAC 数据专栏/数据出境安全评估",
+      "doc_kind": "fulltext"
     },
     {
       "id": "standard-contract-filing-guide-v1-2023-05-30",
@@ -589,7 +630,8 @@
       "category": "guide",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/个人信息出境标准合同"
+      "discovered_via": "CAC 数据专栏/个人信息出境标准合同",
+      "doc_kind": "announcement"
     },
     {
       "id": "qa-2023-02-24",
@@ -598,7 +640,8 @@
       "category": "explainer",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/个人信息出境标准合同"
+      "discovered_via": "CAC 数据专栏/个人信息出境标准合同",
+      "doc_kind": "fulltext"
     },
     {
       "id": "pi-certification-announcement-2022-11-18",
@@ -607,7 +650,8 @@
       "category": "rule",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/个人信息出境认证"
+      "discovered_via": "CAC 数据专栏/个人信息出境认证",
+      "doc_kind": "announcement"
     },
     {
       "id": "pi-certification-impl-rules-2022-11-18",
@@ -616,7 +660,8 @@
       "category": "rule",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/个人信息出境认证"
+      "discovered_via": "CAC 数据专栏/个人信息出境认证",
+      "doc_kind": "fulltext"
     },
     {
       "id": "cross-border-assessment-guide-v1-2022-08-31",
@@ -625,7 +670,8 @@
       "category": "guide",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据出境安全评估"
+      "discovered_via": "CAC 数据专栏/数据出境安全评估",
+      "doc_kind": "announcement"
     },
     {
       "id": "cac-doc-2022-07-07",
@@ -634,7 +680,8 @@
       "category": "report",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据出境安全评估"
+      "discovered_via": "CAC 数据专栏/数据出境安全评估",
+      "doc_kind": "announcement"
     },
     {
       "id": "qa-2022-07-07",
@@ -643,7 +690,8 @@
       "category": "explainer",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据出境安全评估"
+      "discovered_via": "CAC 数据专栏/数据出境安全评估",
+      "doc_kind": "fulltext"
     },
     {
       "id": "draft-consultation-2022-06-30",
@@ -652,7 +700,8 @@
       "category": "rule",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/个人信息出境标准合同"
+      "discovered_via": "CAC 数据专栏/个人信息出境标准合同",
+      "doc_kind": "fulltext"
     },
     {
       "id": "draft-consultation-2021-10-29",
@@ -661,7 +710,8 @@
       "category": "rule",
       "publisher": "国家互联网信息办公室",
       "official": true,
-      "discovered_via": "CAC 数据专栏/数据出境安全评估"
+      "discovered_via": "CAC 数据专栏/数据出境安全评估",
+      "doc_kind": "fulltext"
     },
     {
       "id": "gbt-45654-2025-openstd",
@@ -670,7 +720,8 @@
       "category": "standard",
       "publisher": "国家市场监督管理总局、国家标准化管理委员会",
       "official": true,
-      "note": "检索结果页,非标准正文;用于佐证标准号与名称存在,量化阈值仍需取正文"
+      "note": "检索结果页,非标准正文;用于佐证标准号与名称存在,量化阈值仍需取正文",
+      "doc_kind": "index"
     }
   ]
 }

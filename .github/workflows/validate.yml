@@ -5,7 +5,7 @@ on:
     branches: [main]
   pull_request:
   schedule:
-    # 03:00 Beijing time (19:00 UTC) — catches sources that go dead upstream.
+    # Tuesday 03:00 Beijing time (Monday 19:00 UTC) — catches sources that go dead upstream.
     - cron: "0 19 * * 1"
   workflow_dispatch:
 
@@ -29,11 +29,8 @@ jobs:
         run: python3 scripts/validate.py
 
   links:
-    name: primary sources still reachable
+    name: primary sources still reachable (report only)
     runs-on: ubuntu-latest
-    # Upstream government sites rate-limit and occasionally block CI egress,
-    # so a dead link reports without failing the merge.
-    continue-on-error: true
     steps:
       - uses: actions/checkout@v4
 
@@ -48,17 +45,41 @@ jobs:
 
           spec = json.load(open("scripts/sources.json", encoding="utf-8"))
           ua = {"User-Agent": "Mozilla/5.0 (compatible; compliance-lib link-check)"}
-          dead = []
+          # Chinese government hosts routinely rate-limit or 403 datacenter
+          # egress, so an unreachable URL is reported in the job summary rather
+          # than failed — otherwise every PR shows a red check for a repo that
+          # is fine, and a genuinely dead source becomes indistinguishable from
+          # CI being blocked.
+          import os, urllib.error
+          gone, blocked = [], []
           for s in spec["sources"]:
               try:
                   req = urllib.request.Request(s["url"], headers=ua)
                   with urllib.request.urlopen(req, timeout=30) as r:
                       print(f"  {r.status}  {s['id']}")
+              except urllib.error.HTTPError as exc:
+                  if exc.code in (404, 410):
+                      print(f"  GONE {s['id']}: HTTP {exc.code}")
+                      gone.append(f"{s['id']} (HTTP {exc.code})")
+                  else:
+                      print(f"  ???  {s['id']}: HTTP {exc.code}")
+                      blocked.append(f"{s['id']} (HTTP {exc.code})")
               except Exception as exc:
-                  print(f"  DEAD {s['id']}: {type(exc).__name__}")
-                  dead.append(s["id"])
-          if dead:
-              print(f"\n{len(dead)} unreachable: {', '.join(dead)}")
-              sys.exit(1)
-          print("\nall source URLs reachable")
+                  print(f"  ???  {s['id']}: {type(exc).__name__}")
+                  blocked.append(f"{s['id']} ({type(exc).__name__})")
+
+          summary = os.environ.get("GITHUB_STEP_SUMMARY")
+          lines = ["## Source URL check", ""]
+          lines.append(f"- checked: {len(spec['sources'])}")
+          lines.append(f"- gone (404/410, needs a new URL): {len(gone)}")
+          lines.append(f"- unreachable from CI (likely egress blocking): {len(blocked)}")
+          for label, items in (("Gone", gone), ("Unreachable", blocked)):
+              if items:
+                  lines += ["", f"### {label}", ""] + [f"- {i}" for i in items]
+          if summary:
+              with open(summary, "a", encoding="utf-8") as fh:
+                  fh.write("\n".join(lines) + "\n")
+          print("\n".join(lines))
+          # Only a real 404/410 is actionable; egress noise must not fail CI.
+          sys.exit(1 if gone else 0)
           PY

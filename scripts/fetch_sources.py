@@ -264,6 +264,12 @@ def main() -> int:
             record["charset"] = charset
             record["text_path"] = str(text_path.relative_to(REPO))
             record["text_chars"] = len(extractor.text)
+            # Quotes are verified against the text layer, so the text layer needs
+            # its own digest: hashing only raw/ would leave edits to text/
+            # undetected wherever they fall outside a quoted span.
+            record["text_sha256"] = hashlib.sha256(
+                text_path.read_bytes()
+            ).hexdigest()
             # served_title lets a reviewer spot a URL that points at the wrong page.
             record["served_title"] = extractor.title
         elif ext == "pdf":
@@ -275,6 +281,7 @@ def main() -> int:
                 text_path.write_text(text, encoding="utf-8")
                 record["text_path"] = str(text_path.relative_to(REPO))
                 record["text_chars"] = len(text)
+                record["text_sha256"] = hashlib.sha256(text_path.read_bytes()).hexdigest()
                 record["note"] = "text extracted with pdftotext (poppler)"
         else:
             record["note"] = f"binary ({ext}); no text extraction"
@@ -285,6 +292,11 @@ def main() -> int:
         time.sleep(DELAY_SECONDS)
 
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)
+    if ok_count == 0 and failed == 0 and MANIFEST.exists():
+        # Nothing was fetched, so rewriting the manifest would only churn
+        # generated_at and leave a dirty tree after a no-op run.
+        print(f"\nnothing to fetch (skipped={skipped}); manifest unchanged")
+        return 0
     MANIFEST.write_text(
         json.dumps(
             {

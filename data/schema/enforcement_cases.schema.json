@@ -3,7 +3,14 @@
   "title": "Enforcement case record",
   "description": "One violation category from one official enforcement notice. Column order in enforcement_cases.csv must match the property order below — scripts/validate.py enforces it.",
   "type": "object",
-  "required": ["id", "date", "authority", "violation_category", "app_count", "source_id", "verification"],
+  "required": [
+    "id",
+    "date",
+    "authority",
+    "violation_category",
+    "source_id",
+    "verification"
+  ],
   "properties": {
     "id": {
       "type": "string",
@@ -27,7 +34,7 @@
     },
     "app_count": {
       "type": "integer",
-      "description": "number of apps cited under this category"
+      "description": "number of apps cited under this category. LEAVE BLANK when the notice states a problem type without a count — CONTRIBUTING says do not guess. A blank here is a fact about the source, not a missing value."
     },
     "example_apps": {
       "type": "string",
@@ -46,7 +53,11 @@
     },
     "verification": {
       "type": "string",
-      "enum": ["confirmed", "disputed", "unverified"]
+      "enum": [
+        "confirmed",
+        "disputed",
+        "unverified"
+      ]
     },
     "evidence_quote": {
       "type": "string",
