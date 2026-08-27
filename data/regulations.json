@@ -346,8 +346,9 @@
       "summary": "按App类型逐一列明「必要个人信息」范围,是必要原则执法的直接依据。",
       "source_id": "app-necessary-pi-scope",
       "source_url": "https://www.cac.gov.cn/2021-03/22/c_1617990997054277.htm",
-      "verification": "unverified",
-      "conflict_note": "归档正文为印发通知形式,施行日表述需进一步核对后再填 effective_date,暂不填以免出错。"
+      "verification": "confirmed",
+      "effective_date": "2021-05-01",
+      "evidence_quote": "第七条 本规定自2021年5月1日起施行。"
     },
     {
       "id": "app-violation-identification-method",
@@ -382,8 +383,9 @@
       "summary": "核心/重要/一般三级分级框架与重要数据识别指南;网安标委首份数据安全技术国家标准。",
       "source_id": "gbt-43697-2024-openstd",
       "source_url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F0C385EDC38CBF277AEC021F23126ADE",
-      "verification": "unverified",
-      "conflict_note": "归档页为标准检索条目(742字),未含标准正文;发布/实施日需以标准平台条目字段为准,尚未逐字取证。"
+      "verification": "confirmed",
+      "conflict_note": "归档为标准平台检索条目页,含发布/实施日期字段但**不含标准正文**;引用标准条文(如三级分级口径)前须取正文。",
+      "evidence_quote": "2024-03-15"
     },
     {
       "id": "tc260-pi-standard-system-2025",
@@ -700,7 +702,7 @@
       "source_url": "https://www.tc260.org.cn/upload/2025-09-16/1757991247699056052.pdf",
       "verification": "confirmed",
       "evidence_quote": "2                       GB/T 35273-2020   推荐性国家标准",
-      "conflict_note": "标准号与名称取自个保国标体系(2025版)定稿附件清单;本库未归档标准正文,引用具体条款前请取正文。"
+      "conflict_note": "个保国标体系(2025版)定稿附件标注其状态为「修订中(草案)」,不宜作长期基线锁死。"
     }
   ]
 }

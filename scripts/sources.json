@@ -662,6 +662,15 @@
       "publisher": "国家互联网信息办公室",
       "official": true,
       "discovered_via": "CAC 数据专栏/数据出境安全评估"
+    },
+    {
+      "id": "gbt-45654-2025-openstd",
+      "title": "GB/T 45654-2025 网络安全技术 生成式人工智能服务安全基本要求(标准平台检索条目)",
+      "url": "https://openstd.samr.gov.cn/bzgk/gb/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=45654",
+      "category": "standard",
+      "publisher": "国家市场监督管理总局、国家标准化管理委员会",
+      "official": true,
+      "note": "检索结果页,非标准正文;用于佐证标准号与名称存在,量化阈值仍需取正文"
     }
   ]
 }
