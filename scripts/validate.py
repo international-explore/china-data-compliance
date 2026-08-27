@@ -30,6 +30,7 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 DATA = REPO / "data"
 SCHEMA_DIR = DATA / "schema"
 DOCS = REPO / "docs"
@@ -275,6 +276,66 @@ def check_csv_datasets(manifest: dict[str, dict]) -> None:
                 check_common_rules(clean, f"{path.stem}:line{i}", manifest)
 
 
+def check_quotes(manifest: dict[str, dict]) -> None:
+    """Every `quote` field must occur verbatim in its archived source text.
+
+    This is the gate that stops a plausible-sounding but invented provision
+    from entering the library: a quote either is in the file or it is not.
+    """
+    try:
+        from verify_quotes import normalise  # same folder
+    except ImportError:  # pragma: no cover - only if the file is removed
+        warn("scripts/verify_quotes.py missing — quote verification skipped")
+        return
+
+    text_dir = REPO / "sources" / "text"
+    cache: dict[str, str] = {}
+
+    def haystack(sid: str) -> str | None:
+        if sid not in cache:
+            path = text_dir / f"{sid}.txt"
+            if not path.exists():
+                return None
+            cache[sid] = normalise(path.read_text(encoding="utf-8"))
+        return cache[sid]
+
+    checked = 0
+    for path in sorted(list(DATA.glob("*.csv")) + list(DATA.glob("*.json"))):
+        if path.parent.name == "schema":
+            continue
+        if path.suffix == ".csv":
+            with path.open(encoding="utf-8", newline="") as fh:
+                records = list(csv.DictReader(fh))
+        else:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+            records = payload.get("records", payload if isinstance(payload, list) else [])
+
+        for i, rec in enumerate(records, start=2):
+            for field in ("quote", "evidence_quote"):
+                quote = (rec.get(field) or "").strip()
+                if not quote:
+                    continue
+                sids = [s.strip() for s in str(rec.get("source_id", "")).split(",") if s.strip()]
+                if not sids:
+                    err(f"{path.stem}:{rec.get('id', i)}: has {field} but no source_id")
+                    continue
+                checked += 1
+                # An evidence_quote may stitch two passages with an ellipsis.
+                fragments = [f.strip() for f in re.split(r"\s*…+\s*|\s*\.\.\.\s*", quote) if f.strip()]
+                for frag in fragments:
+                    if len(normalise(frag)) < 6:
+                        continue
+                    if not any(
+                        (h := haystack(s)) is not None and normalise(frag) in h for s in sids
+                    ):
+                        err(
+                            f"{path.stem}:{rec.get('id', i)}.{field}: not found verbatim in "
+                            f"{sids} — {frag[:44]!r}"
+                        )
+    if checked:
+        print(f"  quotes verified verbatim against archives: {checked}")
+
+
 def check_docs_links(manifest: dict[str, dict]) -> None:
     """Every archived URL should be the one docs actually cite."""
     archived_urls = {rec["url"] for rec in manifest.values() if rec.get("ok")}
@@ -302,6 +363,7 @@ def main() -> int:
     check_archive_integrity(manifest)
     check_json_datasets(manifest)
     check_csv_datasets(manifest)
+    check_quotes(manifest)
     check_docs_links(manifest)
 
     if warnings and not args.quiet:
