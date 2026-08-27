@@ -335,6 +335,37 @@ def check_quotes(manifest: dict[str, dict]) -> None:
     if checked:
         print(f"  quotes verified verbatim against archives: {checked}")
 
+    # A verified quote does not protect the prose beside it: an obligation can
+    # summarise "20 个工作日" as "200 个工作日" and the quote still passes.
+    # So every quantity stated in the summary must also occur in the source.
+    quantity_re = re.compile(
+        r"\d+\s*(?:个工作日|个月|年|日内|万人|人以上|%|)(?=[^\d]|$)"
+    )
+    numeric_checked = 0
+    for path in sorted(DATA.glob("*.csv")):
+        if path.parent.name == "schema":
+            continue
+        with path.open(encoding="utf-8", newline="") as fh:
+            for i, rec in enumerate(csv.DictReader(fh), start=2):
+                summary = (rec.get("obligation") or "").strip()
+                if not summary:
+                    continue
+                sids = [s.strip() for s in str(rec.get("source_id", "")).split(",") if s.strip()]
+                for token in {t.strip() for t in quantity_re.findall(summary) if t.strip()}:
+                    norm = normalise(token)
+                    if len(norm) < 3:
+                        continue  # bare digits are too noisy to police
+                    numeric_checked += 1
+                    if not any(
+                        (h := haystack(s)) is not None and norm in h for s in sids
+                    ):
+                        err(
+                            f"{path.stem}:{rec.get('id', i)}.obligation: quantity {token!r} "
+                            f"does not occur in {sids} — the summary may have drifted from the source"
+                        )
+    if numeric_checked:
+        print(f"  quantities in obligation summaries checked against archives: {numeric_checked}")
+
 
 def check_docs_links(manifest: dict[str, dict]) -> None:
     """Every archived URL should be the one docs actually cite."""
